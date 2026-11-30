@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather — New York, NY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="weather">
+    <header class="current">
+      <h1 class="current__city">New York, NY</h1>
+      <p class="current__date">Tuesday, April 15th</p>
+      <p class="current__summary">Overcast</p>
+
+      <div class="current__body">
+        <div class="current__temp">
+          <img class="current__icon" src="icons/cloudy.svg" alt="Overcast" width="64" height="64">
+          <p class="current__value">58<sup class="current__unit">°F</sup></p>
+        </div>
+        <ul class="current__details">
+          <li>Precipitation: <span>100%</span></li>
+          <li>Humidity: <span>97%</span></li>
+          <li>Wind: <span>4 mph SW</span></li>
+          <li>Pollen Count: <span>36</span></li>
+        </ul>
+      </div>
+    </header>
+
+    <ul class="forecast">
+      <li class="day">
+        <span class="day__name">Today</span>
+        <img class="day__icon" src="icons/storm.svg" alt="Thunderstorm" width="64" height="64">
+        <span class="day__temps"><span class="day__high">68°</span><span class="day__low">36°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Wednesday</span>
+        <img class="day__icon" src="icons/sunny.svg" alt="Sunny" width="64" height="64">
+        <span class="day__temps"><span class="day__high">50°</span><span class="day__low">39°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Thursday</span>
+        <img class="day__icon" src="icons/sunny.svg" alt="Sunny" width="64" height="64">
+        <span class="day__temps"><span class="day__high">55°</span><span class="day__low">39°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Friday</span>
+        <img class="day__icon" src="icons/partly-cloudy.svg" alt="Partly cloudy" width="64" height="64">
+        <span class="day__temps"><span class="day__high">54°</span><span class="day__low">43°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Saturday</span>
+        <img class="day__icon" src="icons/rainy.svg" alt="Rain" width="64" height="64">
+        <span class="day__temps"><span class="day__high">64°</span><span class="day__low">46°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Sunday</span>
+        <img class="day__icon" src="icons/rainy.svg" alt="Rain" width="64" height="64">
+        <span class="day__temps"><span class="day__high">64°</span><span class="day__low">50°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+      <li class="day">
+        <span class="day__name">Monday</span>
+        <img class="day__icon" src="icons/partly-cloudy.svg" alt="Partly cloudy" width="64" height="64">
+        <span class="day__temps"><span class="day__high">61°</span><span class="day__low">50°</span></span>
+        <span class="day__pollen">Pollen <span>36</span></span>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
